@@ -3,6 +3,23 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18653597.svg)](https://doi.org/10.5281/zenodo.18653597)
 
 Preprint | Hypothesis | Conceptual Model
+
+---
+
+## Support Independent Research
+
+Support the scientific research and educational activities of Kisro Foundation.
+
+**Research Funding and Support:**
+
+[Support Kisro Foundation](https://kisrofoundation.github.io/research-support-/)
+
+Your voluntary support helps encourage independent scientific research.
+
+**Kisro Foundation**  
+Dineshkumar Lalgi  
+Independent Researcher
+
 # Dynamics-in-the-Moons'-of-Mars
 A Conceptual Model of Dilaso Spiral Wave Dynamics in the Moons' of Marse ( Phobos-Deimos ) System. Hypotheses exploring framework of resonance based tidal modulation.
 ---
